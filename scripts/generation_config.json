@@ -1,0 +1,45 @@
+{
+  "base_model_id": "Qwen/Qwen-Image-Edit",
+  "base_model_revision": "ac7f9318f633fc4b5778c59367c8128225f1e3de",
+  "lora": {
+    "adapter_name": "lightning8_original_edit",
+    "file_bytes": 849608296,
+    "filename": "Qwen-Image-Edit-Lightning-8steps-V1.0-bf16.safetensors",
+    "repo_id": "lightx2v/Qwen-Image-Lightning",
+    "revision": "7de660e4a161ea97c8c85deb4ae2677c88471bb2",
+    "scale": 1.0,
+    "sha256": "36ee4ff860856559b9c581eaa69414900488f3de8be2f2448586daec77e201b9"
+  },
+  "parameters": {
+    "canonical_canvas_wh": [
+      256,
+      768
+    ],
+    "dtype": "bfloat16",
+    "height": null,
+    "negative_prompt": " ",
+    "num_inference_steps": 8,
+    "output_dimension_policy": "official_default_approximately_1mp_native_aspect",
+    "seed": 0,
+    "true_cfg_scale": 1.0,
+    "vae_tiling": true,
+    "width": null
+  },
+  "scheduler_config": {
+    "base_image_seq_len": 256,
+    "base_shift": 1.0986122886681098,
+    "invert_sigmas": false,
+    "max_image_seq_len": 8192,
+    "max_shift": 1.0986122886681098,
+    "num_train_timesteps": 1000,
+    "shift": 1.0,
+    "shift_terminal": null,
+    "stochastic_sampling": false,
+    "time_shift_type": "exponential",
+    "use_beta_sigmas": false,
+    "use_dynamic_shifting": true,
+    "use_exponential_sigmas": false,
+    "use_karras_sigmas": false
+  },
+  "offload_strategy": "group_stream"
+}

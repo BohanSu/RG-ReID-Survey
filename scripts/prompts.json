@@ -1,0 +1,47 @@
+{
+  "parameters": {
+    "seed": 0,
+    "true_cfg_scale": 1.0,
+    "negative_prompt": " ",
+    "num_inference_steps": 8,
+    "width": null,
+    "height": null,
+    "dtype": "bfloat16",
+    "canonical_canvas_wh": [
+      256,
+      768
+    ],
+    "vae_tiling": true,
+    "output_dimension_policy": "official_default_approximately_1mp_native_aspect"
+  },
+  "prompts": [
+    {
+      "id": "G0",
+      "prompt": "Reconstruct the original surveillance person crop faithfully without editing anything. Keep the original pedestrian, clothes, background, lighting and framing. Preserve the identity, face visibility and any original face blur, hairstyle, body proportions, pose, viewpoint, crop framing, carried objects, shoes and lighting of {target_person}. Preserve every visual factor except the requested edit. Do not add people, limbs or body regions outside the original crop."
+    },
+    {
+      "id": "B1",
+      "prompt": "Edit only the background behind {target_person}. Keep its original environment category and spatial layout, but visibly change the background surface colors and small scene details. Keep the person and their clothing unchanged. Preserve the identity, face visibility and any original face blur, hairstyle, body proportions, pose, viewpoint, crop framing, carried objects, shoes and lighting of {target_person}. Preserve every visual factor except the requested edit. Do not add people, limbs or body regions outside the original crop."
+    },
+    {
+      "id": "B2",
+      "prompt": "Edit only the background behind {target_person}. Replace the background layout, structures and objects with a visibly different layout while preserving the original indoor versus outdoor environment category: if the original background is indoors, use a different public interior; if outdoors, use a different daytime outdoor pedestrian setting. Preserve the original exposure, light color and light direction on the person. Keep the person and their clothing unchanged. Preserve the identity, face visibility and any original face blur, hairstyle, body proportions, pose, viewpoint, crop framing, carried objects, shoes and lighting of {target_person}. Preserve every visual factor except the requested edit. Do not add people, limbs or body regions outside the original crop."
+    },
+    {
+      "id": "B3",
+      "prompt": "Edit only the background behind {target_person}. Switch to the opposite indoor/outdoor environment category from the original image: for an originally indoor background, use a different daytime urban pedestrian street; for an originally outdoor background, use a bright public indoor corridor. Make a complete scene-category change. Preserve the original exposure, light color and light direction on the person. Keep the person and their clothing unchanged. Preserve the identity, face visibility and any original face blur, hairstyle, body proportions, pose, viewpoint, crop framing, carried objects, shoes and lighting of {target_person}. Preserve every visual factor except the requested edit. Do not add people, limbs or body regions outside the original crop."
+    },
+    {
+      "id": "C1",
+      "prompt": "Edit only the color of the outer upper-body garment worn by {target_person} to a clearly contrasting solid color different from the original. Preserve the garment material, texture, cut, sleeve length and all lower-body clothing. Keep the background unchanged. Preserve the identity, face visibility and any original face blur, hairstyle, body proportions, pose, viewpoint, crop framing, carried objects, shoes and lighting of {target_person}. Preserve every visual factor except the requested edit. Do not add people, limbs or body regions outside the original crop."
+    },
+    {
+      "id": "C2",
+      "prompt": "Edit only the upper-body garment worn by {target_person}: change its color and apply a clearly visible red-and-white checked textile pattern. Preserve its original cut, coverage and sleeve length and all lower-body clothing. Keep the background unchanged. Preserve the identity, face visibility and any original face blur, hairstyle, body proportions, pose, viewpoint, crop framing, carried objects, shoes and lighting of {target_person}. Preserve every visual factor except the requested edit. Do not add people, limbs or body regions outside the original crop."
+    },
+    {
+      "id": "C3",
+      "prompt": "Change the upper-body and lower-body clothing of {target_person} to a visibly different casual outfit: an olive fabric jacket and beige trousers, with contrasting color, fabric texture and clothing style from the original. Keep the body proportions, pose and visible limb positions. Keep the background unchanged. Preserve the identity, face visibility and any original face blur, hairstyle, body proportions, pose, viewpoint, crop framing, carried objects, shoes and lighting of {target_person}. Preserve every visual factor except the requested edit. Do not add people, limbs or body regions outside the original crop."
+    }
+  ]
+}
