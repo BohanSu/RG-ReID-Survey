@@ -1,4 +1,4 @@
-# From Short-Term to Long-Term Appearance Variations: Robust and Generalizable Person Re-Identification
+# RG-ReID-Survey
 
 This is the companion repository for the survey *From Short-Term to Long-Term Appearance Variations: Robust and Generalizable Person Re-Identification*.
 
