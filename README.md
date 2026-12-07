@@ -1,6 +1,10 @@
-# AVReID
+# From Short-Term to Long-Term Appearance Variations: Robust and Generalizable Person Re-Identification
 
-Generation scripts for evaluating person re-identification across appearance variations. These scripts extract the image generation recipes used in AVReID1000, a benchmark built from 1,000 query identities in the official MSMT17 V2 test split.
+This is the companion repository for the survey *From Short-Term to Long-Term Appearance Variations: Robust and Generalizable Person Re-Identification*.
+
+## AVReID1000 generation scripts
+
+AVReID1000 evaluates person re-identification across appearance variations using 1,000 query identities from the official MSMT17 V2 test split. This repository provides the image generation recipes used to create its edited query variants.
 
 ## Conditions
 
